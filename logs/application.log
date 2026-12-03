@@ -1,0 +1,13 @@
+2026-12-02T13:01:01.767918 [INFO] DatasetService.loadDataset başladı.
+2026-12-02T13:01:01.769857 [INFO] DatasetService.loadDataset başarıyla tamamlandı.
+2026-12-02T13:01:01.770449 [INFO] DatasetService.loadDataset çalışma süresi: 2.116875 ms
+2026-12-02T13:01:01.770598 [INFO] DatasetService.printDatasetSummary başladı.
+2026-12-02T13:01:01.770860 [INFO] DatasetService.printDatasetSummary başarıyla tamamlandı.
+2026-12-02T13:01:01.770941 [INFO] DatasetService.printDatasetSummary çalışma süresi: 0.336709 ms
+2026-12-02T13:01:01.771061 [INFO] PcaService.applyPca başladı.
+2026-12-02T13:01:01.781151 [INFO] PcaService.applyPca başarıyla tamamlandı.
+2026-12-02T13:01:01.781390 [INFO] PcaService.applyPca çalışma süresi: 10.311959 ms
+2026-12-02T13:01:01.781886 [INFO] VisualizationService.saveResults başladı.
+2026-12-02T13:01:01.785508 [INFO] VisualizationService.saveResults başarıyla tamamlandı.
+2026-12-02T13:01:01.785608 [INFO] VisualizationService.saveResults çalışma süresi: 3.712167 ms
+2026-12-02T13:01:01.785835 [INFO] Performans metrikleri kaydedildi: output/performance_metrics.csv

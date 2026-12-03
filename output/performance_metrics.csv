@@ -1,0 +1,5 @@
+method,invocations,failures,total_ms,average_ms,max_ms
+DatasetService.loadDataset,1,0,2.116875,2.116875,2.116875
+DatasetService.printDatasetSummary,1,0,0.336709,0.336709,0.336709
+PcaService.applyPca,1,0,10.311959,10.311959,10.311959
+VisualizationService.saveResults,1,0,3.712167,3.712167,3.712167
